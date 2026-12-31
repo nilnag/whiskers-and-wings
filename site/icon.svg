@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Whiskers &amp; Wings concept icon">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#EFE5D8" stroke="#C5B49F" stroke-width="1.2"/>
+  <rect x="3.2" y="3.2" width="57.6" height="57.6" rx="12.8" fill="none" stroke="#FFFDF9" stroke-opacity="0.72" stroke-width="1"/>
+  <ellipse fill="#1B1512" fill-opacity="0.14" cx="32" cy="47.5" rx="16.5" ry="4"/>
+  <path fill="#B85214" d="M13.5 34.5 C16.5 21.5 28 16.5 39 20.5 C31.5 24 27 29.5 24.5 37.5 C19.5 38.5 16 37.2 13.5 34.5 Z"/>
+  <path fill="#E89B54" d="M50.5 34.5 C47.5 21.5 36 16.5 25 20.5 C32.5 24 37 29.5 39.5 37.5 C44.5 38.5 48 37.2 50.5 34.5 Z"/>
+  <path fill="#0D5E43" d="M22.5 33.5 L24.8 24.8 L30.2 30.2 H33.8 L39.2 24.8 L41.5 33.5 C41.5 40.5 37.5 44.5 32 44.5 C26.5 44.5 22.5 40.5 22.5 33.5 Z"/>
+  <circle fill="#FAF4EC" cx="28.3" cy="35" r="1.45"/>
+  <circle fill="#FAF4EC" cx="35.7" cy="35" r="1.45"/>
+  <line fill="none" stroke="#FAF4EC" stroke-width="1.2" stroke-linecap="round" x1="21.5" y1="37.2" x2="26.2" y2="38"/>
+  <line fill="none" stroke="#FAF4EC" stroke-width="1.2" stroke-linecap="round" x1="21.5" y1="40.2" x2="26.2" y2="39.6"/>
+  <line fill="none" stroke="#FAF4EC" stroke-width="1.2" stroke-linecap="round" x1="42.5" y1="37.2" x2="37.8" y2="38"/>
+  <line fill="none" stroke="#FAF4EC" stroke-width="1.2" stroke-linecap="round" x1="42.5" y1="40.2" x2="37.8" y2="39.6"/>
+</svg>

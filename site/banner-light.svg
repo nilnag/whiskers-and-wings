@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 280" width="1280" height="280" role="img" aria-label="Whiskers &amp; Wings — Calm, ad-free mobile game. Coming soon from Nil Nag. Star on GitHub to vote.">
+  <defs>
+    <clipPath id="card-clip-light">
+      <rect x="12" y="12" width="1256" height="256" rx="14"/>
+    </clipPath>
+    <linearGradient id="tile-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5ECE1"/>
+      <stop offset="100%" stop-color="#E6D9C8"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1280" height="280" fill="#F3EAE0"/>
+  <g clip-path="url(#card-clip-light)">
+    <rect x="12" y="12" width="1256" height="256" fill="#E8DDD0"/>
+    <path d="M1178.53 201.38A92.00 92.00 0 0 1 1066.60 221.12 M1048.62 208.53A92.00 92.00 0 0 1 1028.88 96.60 M1041.47 78.62A92.00 92.00 0 0 1 1153.40 58.88 M1171.38 71.47A92.00 92.00 0 0 1 1191.12 183.40 M1216.38 227.90A138.00 138.00 0 0 1 1040.10 258.99 M1022.10 246.38A138.00 138.00 0 0 1 991.01 70.10 M1003.62 52.10A138.00 138.00 0 0 1 1179.90 21.01 M1197.90 33.62A138.00 138.00 0 0 1 1228.99 209.90 M1254.15 254.35A184.00 184.00 0 0 1 1013.66 296.76 M995.65 284.15A184.00 184.00 0 0 1 953.24 43.66 M965.85 25.65A184.00 184.00 0 0 1 1206.34 -16.76 M1224.35 -4.15A184.00 184.00 0 0 1 1266.76 236.34 M1291.88 280.78A230.00 230.00 0 0 1 987.24 334.50 M969.22 321.88A230.00 230.00 0 0 1 915.50 17.24 M928.12 -0.78A230.00 230.00 0 0 1 1232.76 -54.50 M1250.78 -41.88A230.00 230.00 0 0 1 1304.50 262.76 M1329.60 307.19A276.00 276.00 0 0 1 960.83 372.21 M942.81 359.60A276.00 276.00 0 0 1 877.79 -9.17 M890.40 -27.19A276.00 276.00 0 0 1 1259.17 -92.21 M1277.19 -79.60A276.00 276.00 0 0 1 1342.21 289.17" transform="translate(-0.9 -0.9)" fill="none" stroke="#D5C6B4" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M1178.53 201.38A92.00 92.00 0 0 1 1066.60 221.12 M1048.62 208.53A92.00 92.00 0 0 1 1028.88 96.60 M1041.47 78.62A92.00 92.00 0 0 1 1153.40 58.88 M1171.38 71.47A92.00 92.00 0 0 1 1191.12 183.40 M1216.38 227.90A138.00 138.00 0 0 1 1040.10 258.99 M1022.10 246.38A138.00 138.00 0 0 1 991.01 70.10 M1003.62 52.10A138.00 138.00 0 0 1 1179.90 21.01 M1197.90 33.62A138.00 138.00 0 0 1 1228.99 209.90 M1254.15 254.35A184.00 184.00 0 0 1 1013.66 296.76 M995.65 284.15A184.00 184.00 0 0 1 953.24 43.66 M965.85 25.65A184.00 184.00 0 0 1 1206.34 -16.76 M1224.35 -4.15A184.00 184.00 0 0 1 1266.76 236.34 M1291.88 280.78A230.00 230.00 0 0 1 987.24 334.50 M969.22 321.88A230.00 230.00 0 0 1 915.50 17.24 M928.12 -0.78A230.00 230.00 0 0 1 1232.76 -54.50 M1250.78 -41.88A230.00 230.00 0 0 1 1304.50 262.76 M1329.60 307.19A276.00 276.00 0 0 1 960.83 372.21 M942.81 359.60A276.00 276.00 0 0 1 877.79 -9.17 M890.40 -27.19A276.00 276.00 0 0 1 1259.17 -92.21 M1277.19 -79.60A276.00 276.00 0 0 1 1342.21 289.17" transform="translate(0.9 0.9)" fill="none" stroke="#FFFDF9" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="13" y1="13" x2="1267" y2="13" stroke="#FFFAF2" stroke-opacity="0.78" stroke-width="1.5"/>
+  </g>
+  <rect x="12" y="12" width="1256" height="256" rx="14" fill="none" stroke="#CBBBA8" stroke-width="1.5" stroke-dasharray="10 6"/>
+
+  <g transform="translate(60 52) scale(1.5)">
+    <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#tile-light)" stroke="#C5B49F" stroke-width="1.1"/>
+    <rect x="3.2" y="3.2" width="57.6" height="57.6" rx="12.8" fill="none" stroke="#FFFDF9" stroke-opacity="0.72" stroke-width="0.9"/>
+  <ellipse fill="#1B1512" fill-opacity="0.14" cx="32" cy="47.5" rx="16.5" ry="4"/>
+  <path fill="#B85214" d="M13.5 34.5 C16.5 21.5 28 16.5 39 20.5 C31.5 24 27 29.5 24.5 37.5 C19.5 38.5 16 37.2 13.5 34.5 Z"/>
+  <path fill="#E89B54" d="M50.5 34.5 C47.5 21.5 36 16.5 25 20.5 C32.5 24 37 29.5 39.5 37.5 C44.5 38.5 48 37.2 50.5 34.5 Z"/>
+  <path fill="#0D5E43" d="M22.5 33.5 L24.8 24.8 L30.2 30.2 H33.8 L39.2 24.8 L41.5 33.5 C41.5 40.5 37.5 44.5 32 44.5 C26.5 44.5 22.5 40.5 22.5 33.5 Z"/>
+  <circle fill="#FAF4EC" cx="28.3" cy="35" r="1.45"/>
+  <circle fill="#FAF4EC" cx="35.7" cy="35" r="1.45"/>
+  <line fill="none" stroke="#FAF4EC" stroke-width="1.2" stroke-linecap="round" x1="21.5" y1="37.2" x2="26.2" y2="38"/>
+  <line fill="none" stroke="#FAF4EC" stroke-width="1.2" stroke-linecap="round" x1="21.5" y1="40.2" x2="26.2" y2="39.6"/>
+  <line fill="none" stroke="#FAF4EC" stroke-width="1.2" stroke-linecap="round" x1="42.5" y1="37.2" x2="37.8" y2="38"/>
+  <line fill="none" stroke="#FAF4EC" stroke-width="1.2" stroke-linecap="round" x1="42.5" y1="40.2" x2="37.8" y2="39.6"/>
+  </g>
+
+  <text x="184" y="104" font-family="'Epilogue', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="52" font-weight="700" fill="#1B1512" letter-spacing="-1.2">Whiskers &amp; Wings</text>
+  <text x="186" y="140" font-family="'Work Sans', -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#8C3B08">Calm, ad-free mobile game</text>
+
+  <rect x="60" y="182" width="665" height="46" rx="8" fill="#DDD0C0" stroke="#CBBBA8" stroke-width="1.2"/>
+  <circle cx="84" cy="205" r="5" fill="#754300"/>
+  <text x="101" y="211" font-family="'Work Sans', -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1B1512">Coming soon  ·  Star on GitHub to vote  ·  Planned: Data Not Collected  ·  AGPL-3.0</text>
+</svg>
