@@ -18,6 +18,7 @@ STARS_START = "<!-- CONCEPT_STARS:START -->"
 STARS_END = "<!-- CONCEPT_STARS:END -->"
 UPDATED_START = "<!-- CONCEPT_UPDATED:START -->"
 UPDATED_END = "<!-- CONCEPT_UPDATED:END -->"
+ALLOWED_HIDDEN_TOP_NAMES = {".nojekyll"}
 
 
 def _clamp_stars(value: object) -> int:
@@ -75,12 +76,21 @@ def stage_site(site_dir: Path, out_dir: Path) -> None:
         shutil.rmtree(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     for entry in sorted(site_dir.iterdir()):
-        if entry.name in {".DS_Store", "__pycache__"} or entry.name.endswith(".tmp"):
+        if entry.name == "__pycache__" or entry.name.endswith(".tmp"):
+            continue
+        if entry.name.startswith(".") and entry.name not in ALLOWED_HIDDEN_TOP_NAMES:
             continue
         _assert_no_symlinks(entry)
+        if entry.name in ALLOWED_HIDDEN_TOP_NAMES and not entry.is_file():
+            raise ValueError(f"Expected regular file for {entry.name}: {entry}")
         dest = out_dir / entry.name
         if entry.is_dir():
-            shutil.copytree(entry, dest, symlinks=False, ignore=shutil.ignore_patterns(".DS_Store", "*.tmp"))
+            shutil.copytree(
+                entry,
+                dest,
+                symlinks=False,
+                ignore=shutil.ignore_patterns(".*", "*.tmp", "__pycache__", "*.pyc"),
+            )
         elif entry.is_file():
             shutil.copy2(entry, dest)
 
